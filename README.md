@@ -20,7 +20,7 @@ The solution consists of three analytical pages covering:
 - Insurance claims
 - Employee reimbursement requests
 
-The dashboards provide a coherent overview of insurance activities through interactive visualizations, key performance indicators (KPIs), and multidimensional analysis.
+The dashboards provide a coherent overview of insurance activities through interactive visualizations and multidimensional data analysis.
 
 ---
 
@@ -31,9 +31,9 @@ The main objectives of this BI solution are:
 - Analyze medical reimbursement activities.
 - Monitor insurance claims and their processing performance.
 - Analyze employee reimbursement requests.
-- Identify trends and variations across different periods and occupations.
-- Provide meaningful indicators to support decision-making.
-- Transform raw data into clear and interactive visual insights.
+- Examine variations across different periods, occupations, and regions.
+- Facilitate the analysis of insurance-related activities.
+- Transform data into clear and meaningful visual insights.
 
 ---
 
@@ -41,16 +41,9 @@ The main objectives of this BI solution are:
 
 ### 3.1 Medical Reimbursements Dashboard
 
-This dashboard provides an overview of medical reimbursements according to several analytical dimensions, including employee occupation and time period.
+This dashboard provides an analysis of medical reimbursements according to different dimensions, particularly employee occupation and time period.
 
-**Key Performance Indicators:**
-
-- Total reimbursed amounts.
-- Non-reimbursed amounts.
-- Overall reimbursement rate.
-- Acceptance rate of rejected claims.
-- Analysis by employee occupation.
-- Temporal analysis of reimbursements.
+It presents information about reimbursed and non-reimbursed amounts, the overall reimbursement rate, and the acceptance rate of rejected reimbursements. It also facilitates comparisons across different employee occupations and periods.
 
 **Dashboard Screenshot**
 
@@ -62,15 +55,9 @@ This dashboard provides an overview of medical reimbursements according to sever
 
 ### 3.2 Insurance Claims Dashboard
 
-This dashboard analyzes employee insurance claims according to claim type, time period, and processing time.
+This dashboard provides an analysis of insurance claims based on claim type, time period, and processing time.
 
-**Key Performance Indicators:**
-
-- Number of claims by type.
-- Claim rejection rate.
-- Average processing time.
-- Distribution of claims by category.
-- Analysis of claims over time.
+It illustrates the distribution of claims by type, the rejection rate, and the average processing time, helping to monitor claims and understand their processing patterns.
 
 **Dashboard Screenshot**
 
@@ -84,13 +71,7 @@ This dashboard analyzes employee insurance claims according to claim type, time 
 
 This dashboard focuses on reimbursement-related requests according to employee occupation, time period, and geographical region.
 
-**Key Performance Indicators:**
-
-- Total number of requests.
-- Distribution of requests by employee occupation.
-- Monthly thresholds reached by occupation.
-- Number of visits by region.
-- Analysis of requests across different periods.
+It presents the total number of requests, their distribution by employee occupation, the monthly thresholds reached by occupation, and the number of visits by region.
 
 **Dashboard Screenshot**
 
@@ -102,13 +83,10 @@ This dashboard focuses on reimbursement-related requests according to employee o
 
 ## 4. Technologies and Tools
 
-| Technology | Purpose |
-|---|---|
-| Microsoft Power BI | Dashboard development and visualization |
-| Power Query | Data preparation and transformation |
-| DAX | Measures and performance indicators |
-| Business Intelligence | Data analysis and reporting |
-| Data Visualization | Interactive analytical dashboards |
+- Microsoft Power BI
+- Business Intelligence
+- Data Analytics
+- Data Visualization
 
 ---
 
@@ -145,6 +123,7 @@ Master's Student in Data Science and Software Development
 École Supérieure d'Économie Numérique (ESEN), Manouba – Tunisia
 
 
+---
 
 <p align="center">
   <strong>SEBN Health Insurance Analytics Dashboard</strong>
