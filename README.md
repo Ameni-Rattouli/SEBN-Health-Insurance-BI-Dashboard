@@ -12,7 +12,7 @@
 
 This project focuses on the analysis and monitoring of employee health insurance activities at **SEBN Tunisia** through interactive Power BI dashboards.
 
-It represents the **Business Intelligence component of a larger Final Year Project (PFE)**, dedicated to transforming insurance-related data into meaningful information and supporting data-driven decision-making.
+This project represents a Business Intelligence solution dedicated to transforming health insurance data into meaningful information and supporting data-driven decision-making.
 
 The solution consists of three analytical pages covering:
 
